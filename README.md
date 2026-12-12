@@ -50,21 +50,6 @@ PYTHONPATH=src .venv/bin/python scripts/travel_studio.py --open
 
 2026-10-20 增加同为南京→成都、2 人的 3/4/5 天 human 原题压力试跑：三条均提交，最终官方完整通过 2/3，原始首轮为 1/3；4 天的首次 API 故障与重试分别保留。Git 管理代码、测试、脚本、固定任务输入和开发文档；生成的报告、截图与轨迹仅保留本地。复现与报告生成命令见 [Git 工作流](docs/git-workflow.md)。
 
-## 对应 Shopping GRPO 的结构
-
-```text
-Shopping env / ShopSimulator     ↔ ChinaTravel WorldEnv + episode 封装
-页面、商品、规格状态             ↔ 查询结果、证据引用、行程草稿
-搜索、选择、购买                 ↔ 查询、upsert_day、check_draft、submit_plan
-ShopAgentEnv                    ↔ ChinaTravelEpisodeEnv.reset / step / close
-购物 rollout / AgentLoop        ↔ travel_agent.rollout
-Reward v3                       ↔ 官方评估 + travel-terminal-v1 训练奖励
-```
-
-`vendor/ChinaTravel` 固定在 `f445e0011f42594fcc29b8c752ece06ded9a8218`，上游源码未修改。环境调用原生领域 API；城市交通仍通过 `WorldEnv.transportation.goto` 计算。
-
-模型选择实体、次序、活动时间和交通方式。环境只从真实数据填入价格、班次、床型和交通路线，不调用隐藏 planner 代替模型决策。
-
 ## 运行沙盒与开发测试
 
 需要 Python 3.12+。本次在 macOS、Python 3.13 上验证，CPU 即可运行环境；模型使用远程 API。
