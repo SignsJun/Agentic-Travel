@@ -1,0 +1,35 @@
+{
+  "purpose": "development smoke/demo; not a held-out benchmark or training split",
+  "task_ids": [
+    "e20241028160248698752",
+    "e20241028160251109186",
+    "m20241028164637595271"
+  ],
+  "count": 3,
+  "selection": "first two official easy rows, plus first official easy row with days=2",
+  "normalization": "parse CSV list cells, decode literal backslash-n DSL line breaks; no constraint edits",
+  "resources": [
+    {
+      "repo": "LAMDA-NeSy/ChinaTravel-Sandbox",
+      "path": "raw/ChinaTravel_sandbox_zh.zip",
+      "url": "https://huggingface.co/datasets/LAMDA-NeSy/ChinaTravel-Sandbox/resolve/main/raw/ChinaTravel_sandbox_zh.zip?download=true",
+      "bytes": 1027737,
+      "sha256": "42d95ff7b8f96574d0ee972ca77599258e4854a219617868caeb462b79c715bd"
+    },
+    {
+      "repo": "LAMDA-NeSy/ChinaTravel",
+      "path": "easy.csv",
+      "url": "https://huggingface.co/datasets/LAMDA-NeSy/ChinaTravel/resolve/main/easy.csv?download=true",
+      "bytes": 353344,
+      "sha256": "cb0b7940defa8a9b260bac12bee3fb3254678883b40371c3ca8f33c5f37153e3"
+    },
+    {
+      "repo": "LAMDA-NeSy/ChinaTravel",
+      "path": "human.csv",
+      "url": "https://huggingface.co/datasets/LAMDA-NeSy/ChinaTravel/resolve/main/human.csv?download=true",
+      "bytes": 171906,
+      "sha256": "2f0d61e37665a345bd428732ace6e1ce9d6de2af8d292047bcf5cc1c4f9cfc78"
+    }
+  ],
+  "dataset_license": "CC-BY-4.0"
+}

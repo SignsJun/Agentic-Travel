@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="旅行手记查看你的每日行程、往返交通与旅行费用。">
+  <meta name="theme-color" content="#244b40">
+  <title>__TITLE__ · 寻游</title>
+  <link rel="icon" href="data:,">
+  <style>__CSS__</style>
+</head>
+<body id="top" data-save-key="__SAVE_KEY__">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.3a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4"/><path d="M5 10h14M9 3v7m6-7v7M8 18l-2 3m10-3 2 3M8 14h1m6 0h1"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M19 21V3c-4 2-5 8-1 10h1"/></symbol>
+    <symbol id="i-stay" viewBox="0 0 24 24"><path d="M3 18V6m18 12V9M3 14h18v5M6 9h5v5m0-4h6a4 4 0 0 1 4 4M3 19v2m18-2v2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18M7 15h3m4 0h3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6m2 11v-3a6 6 0 0 0-3-5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="19" rx="2"/><path d="M9 8h6m-6 5h6m-6 5h3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#dated-plan">跳至每日行程</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="寻游，回到页面顶部"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span><span>寻游<small>WANDER WELL</small></span></a>
+    <nav class="desktop-nav" aria-label="页面导航"><a href="#dated-plan">每日行程</a><a href="#transport">往返交通</a><a href="#dining">餐饮推荐</a><a href="#stay">住宿安排</a></nav>
+    <button type="button" class="button button-outline save-button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span>收藏行程</span></button>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      __COVER__
+      <div class="hero-shade"></div>
+      <div class="hero-content"><div class="hero-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>中国 · __CITY__<span>WANDER WELL</span></div><h1 id="hero-title">__HERO_TITLE__</h1><p>__HERO_SUBTITLE__</p><div class="hero-tags"><span>城市漫游</span><span>高铁出行</span><span>__PEOPLE__ 人同行</span></div></div>
+      <span class="hero-caption">旅行手记</span>
+    </section>
+    <div class="trip-bar"><div class="trip-route"><span class="trip-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span><div><small>为你整理的旅行计划</small><strong>__ORIGIN__ <span>→</span> __CITY__</strong></div></div><div class="trip-meta"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><div><strong>__DATES__</strong><small>__DAYS__ 天 __NIGHTS__ 晚</small></div></div><div class="trip-party"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><div><strong>__PEOPLE__ 人同行</strong><small>行程建议 · 尚未预订</small></div></div><a class="trip-link" href="#dated-plan">查看行程 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="content-grid">
+      <div class="main-column">
+        <section id="dated-plan" class="section itinerary-section"><div class="section-heading"><div><p class="eyebrow">THE JOURNEY</p><h2>每日行程</h2></div><span class="section-index">01 — __DAYS__</span></div><p class="section-intro">按日期查看停留地点和出发时间。</p><div class="day-tabs" role="tablist" aria-label="选择行程日期">__DAY_TABS__</div>__DAY_PANELS__<p class="plan-note"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg><span>__PLAN_NOTE__</span></p></section>
+        <section id="transport" class="section"><div class="section-heading"><div><p class="eyebrow">ON THE WAY</p><h2>往返车次</h2></div><svg class="section-icon icon" aria-hidden="true"><use href="#i-train"/></svg></div><p class="section-intro">票价和余票均为查询当时的记录。</p><div class="tickets">__TICKETS__</div><p class="fine">出行前请重新确认票价、余票与乘车日期。</p></section>
+        <section id="dining" class="section"><div class="section-heading"><div><p class="eyebrow">TASTE THE CITY</p><h2>沿途餐馆</h2></div><svg class="section-icon icon" aria-hidden="true"><use href="#i-meal"/></svg></div><p class="section-intro">__FOOD_STATUS__</p>__FOOD__<p class="fine">店铺资料与人均消费来自地图查询，仅作参考；节假日营业、排队、桌位与最终账单请以门店当天确认为准。</p></section>
+        <section id="stay" class="section"><div class="section-heading"><div><p class="eyebrow">STAY A LITTLE</p><h2>住宿安排</h2></div><svg class="section-icon icon" aria-hidden="true"><use href="#i-stay"/></svg></div>__STAYS__</section>
+        <section id="before-you-go" class="section before-section"><div class="section-heading"><div><p class="eyebrow">BEFORE YOU GO</p><h2>出发清单</h2></div></div><p class="section-intro">勾选后会保存在当前浏览器。</p><div class="checklist"><label><input type="checkbox" data-check="tickets"><span class="checkbox-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>确认往返车票</strong><small>复查日期、余票与价格，完成购票。</small></span></label><label><input type="checkbox" data-check="hotel"><span class="checkbox-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>选好合适的住宿</strong><small>确认位置、房型、入住日期和取消政策。</small></span></label><label><input type="checkbox" data-check="sights"><span class="checkbox-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>核对景点与市内交通</strong><small>查看开放时间、预约要求，留出接驳时间。</small></span></label><label><input type="checkbox" data-check="packing"><span class="checkbox-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>看看天气，带好随身物品</strong><small>出发前查看预报，携带有效证件。</small></span></label></div><p class="fine">勾选仅保存为你的个人备忘，不代表已完成预订或核验。</p></section>
+      </div>
+      <aside class="side-column" aria-label="旅行概览与费用"><div class="sticky-summary"><section class="budget-card" id="cost"><div class="budget-top"><span class="eyebrow">YOUR TRIP, AT A GLANCE</span><span class="pill">__DAYS__ 天 __NIGHTS__ 晚</span></div><h2>费用参考</h2><p class="budget-label">__RAIL_STATUS__ · __PEOPLE__ 人</p><div class="budget-price"><span>¥</span>__RAIL_TOTAL__</div><p class="per-person">约 ¥__PER_PERSON__ / 人，仅含已列车票</p><div class="cost-breakdown"><div><span>高铁车票</span><strong>¥__RAIL_TOTAL__</strong></div><div><span>住宿安排</span><strong class="muted">__HOTEL_COST__</strong></div><div><span>已列餐食合计</span><strong class="muted">__MEAL_REFERENCE__</strong></div><div><span>门票 · 市内交通</span><strong class="muted">待补充</strong></div></div><div class="cost-note"><span>i</span><p>这不是整趟旅行总价。餐饮仅按门店人均估算，非订单报价；住宿及其他费用仍待补充。</p></div><button class="button button-primary export-button" type="button"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>保存行程单<svg class="icon button-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button><button class="print-button" type="button">打印 / 另存为 PDF</button><small class="local-save-note">行程单保存在你的设备中</small></section><section class="overview-card"><div class="overview-title"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><h3>旅程一览</h3></div>__OVERVIEW__</section></div></aside>
+    </div>
+    <div class="closing-line"><span></span><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span></span></div>
+  </main>
+  <footer class="site-footer wrap"><div><a class="footer-brand" href="#top">寻游 <span>WANDER WELL</span></a><p>旅行手记</p></div><div class="footer-notes"><span>行程为建议，交通、住宿与活动均以实际确认及预订为准。</span>__CREDIT__</div></footer>
+  <textarea id="itinerary-text" hidden>__PLAIN_TEXT__</textarea>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><style>.day-panel[hidden]{display:block}.day-tabs,.save-button,.export-button,.print-button,.overview-card{display:none}</style></noscript>
+  <script>__JS__</script>
+</body>
+</html>

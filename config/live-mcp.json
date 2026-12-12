@@ -1,0 +1,31 @@
+{
+  "servers": {
+    "rail": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "12306-mcp@0.3.10"],
+      "timeout_seconds": 45,
+      "source_url": "https://kyfw.12306.cn/otn/leftTicket/init",
+      "allow_tools": ["get-current-date", "get-stations-code-in-city", "get-station-code-of-citys", "get-station-code-by-names", "get-tickets", "get-train-route-stations"],
+      "date_fields": {"get-tickets": "date", "get-interline-tickets": "date", "get-train-route-stations": "departDate"}
+    },
+    "hotel": {
+      "enabled_env": "LITEAPI_API_KEY",
+      "environment_env": "LITEAPI_ENVIRONMENT",
+      "test_key_prefix": "sand_",
+      "transport": "streamable_http",
+      "url": "https://mcp.liteapi.travel/api/mcp?apiKey=${LITEAPI_API_KEY}",
+      "timeout_seconds": 45,
+      "source_url": "https://docs.liteapi.travel/reference/mcp-server",
+      "allow_tools": ["get_data_hotels", "get_data_hotel", "post_hotels_rates"]
+    },
+    "amap": {
+      "enabled_env": "AMAP_MAPS_API_KEY",
+      "transport": "streamable_http",
+      "url": "https://mcp.amap.com/mcp?key=${AMAP_MAPS_API_KEY}",
+      "timeout_seconds": 30,
+      "source_url": "https://developer.amap.com/api/mcp-server/summary",
+      "allow_tools": ["maps_text_search", "maps_around_search", "maps_search_detail", "maps_geo", "maps_regeocode", "maps_direction_walking", "maps_direction_driving", "maps_direction_transit_integrated", "maps_bicycling", "maps_distance", "maps_weather"]
+    }
+  }
+}

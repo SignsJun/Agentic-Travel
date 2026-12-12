@@ -1,0 +1,14 @@
+[
+  {"id":"relaxed", "query":"从杭州去上海玩两天，轻松慢游，不要特种兵行程，景点少而精，尽量少走路。", "expected":{"pace":"relaxed","sightseeing":"selective","transport":["less_walking"]}},
+  {"id":"packed", "query":"从杭州去上海玩两天，尽量多去几个景点，行程可以紧凑一些，交通优先省时间。", "expected":{"pace":"packed","sightseeing":"more","transport":["time"]}},
+  {"id":"negated_more", "query":"从杭州去上海玩两天，不要安排太多景点，希望轻松一点。", "expected":{"pace":"relaxed","sightseeing":"selective","transport":[]}},
+  {"id":"family_unspecified", "query":"我和孩子从杭州去上海玩两天，预算2000元，请给我旅行规划。", "expected":{"pace":"unspecified","sightseeing":"unspecified","transport":[]}},
+  {"id":"food_only", "query":"从杭州去上海玩两天，想尝试当地特色菜，请给我旅行规划。", "expected":{"pace":"unspecified","sightseeing":"unspecified","transport":[]}},
+  {"id":"mixed_more_relaxed", "query":"从杭州去上海玩两天，想多逛几处景点，但不要赶路，要轻松，市内地铁优先。", "expected":{"pace":"relaxed","sightseeing":"more","transport":["public_transit"]}},
+  {"id":"no_sightseeing", "query":"从杭州去上海住两天，以休息为主，不参观景点，只想吃饭和放松。", "expected":{"pace":"relaxed","sightseeing":"none","transport":[]}},
+  {"id":"balanced_budget", "query":"从杭州去上海玩两天，只挑两处重点景点，节奏适中，交通尽量省钱。", "expected":{"pace":"balanced","sightseeing":"selective","transport":["cost"]}},
+  {"id":"named_is_not_more", "query":"从杭州去上海玩两天，务必去外滩和豫园。", "expected":{"pace":"unspecified","sightseeing":"unspecified","transport":[]}},
+  {"id":"walking_slow", "query":"从杭州去上海玩两天，每天走路游览，慢慢逛，交通尽量省钱。", "expected":{"pace":"relaxed","sightseeing":"unspecified","transport":["walking","cost"]}},
+  {"id":"negated_tight", "query":"带父母从杭州去上海玩两天，不想行程很紧，也不想打卡太多。", "expected":{"pace":"relaxed","sightseeing":"selective","transport":[]}},
+  {"id":"negated_cost", "query":"从杭州去上海玩两天，不需要交通省钱，交通要最快，尽可能多去景点，行程紧一点可以。", "expected":{"pace":"packed","sightseeing":"more","transport":["time"]}}
+]

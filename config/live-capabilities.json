@@ -1,0 +1,11 @@
+[
+  {"capability":"高铁 / 动车班次与票价", "worldenv_tools":["intercity_transport_select"], "provider":"rail", "scope":"指定日期、车站、席别、查询时余票与价格；直达往返已实跑", "gap":"中转组合、下单未实现"},
+  {"capability":"景点检索与分类", "worldenv_tools":["attractions_keys","attractions_select","attractions_nearby","attractions_types"], "provider":"amap", "scope":"地点搜索、周边搜索、POI 详情与分类", "gap":"门票库存和日期特定开放时间不能由 POI 搜索保证"},
+  {"capability":"酒店地点候选", "worldenv_tools":["accommodations_keys","accommodations_select","accommodations_nearby"], "provider":"amap", "scope":"酒店名称、地址、坐标与周边位置", "gap":"地图 POI ID 不等于酒店供应商 ID；不能代表房价 / 可订库存"},
+  {"capability":"酒店房型 / 报价 / 入住条件", "worldenv_tools":["accommodations_select"], "provider":"hotel", "scope":"官方 LiteAPI MCP 接入配置与报价引用、房间人数、入住离店日期检查已实现；待 Key 实测", "gap":"需明确房间分配、儿童年龄及国籍；测试 Key 结果单独标记，尚未订房"},
+  {"capability":"餐厅检索与周边", "worldenv_tools":["restaurants_keys","restaurants_select","restaurants_nearby","restaurants_cuisine","restaurants_with_recommended_food"], "provider":"amap", "scope":"餐厅地点、分类与关键词搜索", "gap":"推荐菜、菜单价格、人均消费字段可能缺失；不能直接等价沙盒字段"},
+  {"capability":"步行 / 公交地铁 / 驾车路径", "worldenv_tools":["goto"], "provider":"amap", "scope":"实际地理路线、距离与预计时长", "gap":"驾车路线费用估计不等于网约车实时报价；未来路况不保证"},
+  {"capability":"地点坐标", "worldenv_tools":["poi_lat_lon_search"], "provider":"amap", "scope":"地理编码、POI 坐标", "gap":"需保留供应商坐标系，与 WorldEnv / OSM 坐标不可直接混用"},
+  {"capability":"营业 / 开放时间", "worldenv_tools":["attractions_id_is_open","restaurants_id_is_open"], "provider":"amap", "scope":"仅使用供应商实际返回的营业时间字段", "gap":"指定日期与节假日特例仍需核实；缺失返回 unknown"},
+  {"capability":"机票班次 / 运价", "worldenv_tools":["intercity_transport_select"], "provider":"flight", "scope":"需另接航班报价供应商，当前未接入", "gap":"不能用 12306 MCP 或历史时刻表替代机票库存"}
+]

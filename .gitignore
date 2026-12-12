@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/raw/
+vendor/ChinaTravel/chinatravel/environment/database*/
+artifacts/
+reports/
+config/*.local.json
+.DS_Store

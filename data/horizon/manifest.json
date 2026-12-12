@@ -1,0 +1,52 @@
+{
+  "purpose": "3/4/5-day development stress trial, one preselected original task each; not a benchmark",
+  "selection": "Same official human split, Nanjing to Chengdu, two people; themes and constraints differ",
+  "source": "https://huggingface.co/datasets/LAMDA-NeSy/ChinaTravel/blob/main/human.csv",
+  "source_sha256": "2f0d61e37665a345bd428732ace6e1ce9d6de2af8d292047bcf5cc1c4f9cfc78",
+  "dataset_license": "CC-BY-4.0",
+  "normalization": "Official CSV parsing only; no natural-language or executable constraint edits",
+  "tasks": [
+    {
+      "public": {
+        "uid": "h20241029143453343691",
+        "start_city": "南京",
+        "target_city": "成都",
+        "days": 3,
+        "people_number": 2,
+        "nature_language": "[当前位置南京,目标位置成都,旅行人数2,旅行天数3] 我们2人想去成都玩3天，本人对美食比较感兴趣，想在游玩成都一些热门景点的同时吃一些地道的当地苍蝇馆子，怎么规划行程"
+      },
+      "constraint_count": 3
+    },
+    {
+      "public": {
+        "uid": "h20241029143759740039",
+        "start_city": "南京",
+        "target_city": "成都",
+        "days": 4,
+        "people_number": 2,
+        "nature_language": "[当前位置南京,目标位置成都,旅行人数2,旅行天数4] 我和我闺蜜俩人打算报团去成都玩4天，我们都是大学生，会拍照，希望景点键嘎嘎出片，有意思"
+      },
+      "constraint_count": 3
+    },
+    {
+      "public": {
+        "uid": "h20241029143750930343",
+        "start_city": "南京",
+        "target_city": "成都",
+        "days": 5,
+        "people_number": 2,
+        "nature_language": "[当前位置南京,目标位置成都,旅行人数2,旅行天数5] 我和闺蜜想去四川玩，计划5天，想要逛逛成都特色，感受当地风土人情，还有品尝成都美食，怎么规划行程"
+      },
+      "constraint_count": 5
+    }
+  ],
+  "planned_protocol": {
+    "samples_per_task": 1,
+    "workers": 3,
+    "max_steps": 60,
+    "max_input_chars": 280000,
+    "model": "deepseek-flash",
+    "temperature": 0.0,
+    "prompt": "travel-prompt-v2.3-four-sights"
+  }
+}
